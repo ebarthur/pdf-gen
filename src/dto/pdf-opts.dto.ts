@@ -21,21 +21,17 @@ export class DefaultViewportDto {
 }
 
 export class MarginDto {
-  @IsNumber()
   @IsOptional()
-  top?: number
+  top?: string | number
 
-  @IsNumber()
   @IsOptional()
-  bottom?: number
+  bottom?: string | number
 
-  @IsNumber()
   @IsOptional()
-  left?: number
+  left?: string | number
 
-  @IsNumber()
   @IsOptional()
-  right?: number
+  right?: string | number
 }
 
 export class PdfOptionsDto {
